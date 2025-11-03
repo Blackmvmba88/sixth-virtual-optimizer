@@ -1,0 +1,1586 @@
+{
+  "analysis_timestamp": 1762143793.875134,
+  "analysis_duration": 0.7611160278320312,
+  "files_analyzed": 205,
+  "issues_found": 957,
+  "patterns_detected": {
+    "blocking_import": 666,
+    "long_function": 115,
+    "todo_fixme": 48,
+    "deep_nesting": 33
+  },
+  "metrics": {
+    "total_files": 205,
+    "total_lines": 43549,
+    "total_issues": 957,
+    "issues_per_kloc": 21.975246274311694,
+    "average_file_size": 212.43414634146342,
+    "technical_debt_ratio": 0.050156739811912224,
+    "performance_issues_ratio": 0.6959247648902821,
+    "maintainability_score": 0,
+    "estimated_improvement_potential": 0.43375130616509927
+  },
+  "file_stats": {
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_models_xl.py": {
+      "lines": 115,
+      "size_bytes": 4893,
+      "imports": 7,
+      "functions": 8,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/extras.py": {
+      "lines": 331,
+      "size_bytes": 12280,
+      "imports": 10,
+      "functions": 14,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/ui_extra_networks.py": {
+      "lines": 839,
+      "size_bytes": 32961,
+      "imports": 23,
+      "functions": 44,
+      "classes": 3
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_hijack_optimizations.py": {
+      "lines": 678,
+      "size_bytes": 23880,
+      "imports": 15,
+      "functions": 39,
+      "classes": 8
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/face_restoration.py": {
+      "lines": 20,
+      "size_bytes": 475,
+      "imports": 1,
+      "functions": 3,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_models.py": {
+      "lines": 1035,
+      "size_bytes": 36502,
+      "imports": 23,
+      "functions": 44,
+      "classes": 4
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/shared_init.py": {
+      "lines": 61,
+      "size_bytes": 2328,
+      "imports": 11,
+      "functions": 1,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/options.py": {
+      "lines": 337,
+      "size_bytes": 12753,
+      "imports": 8,
+      "functions": 25,
+      "classes": 5
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_hijack_clip_old.py": {
+      "lines": 83,
+      "size_bytes": 3504,
+      "imports": 2,
+      "functions": 2,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_emphasis.py": {
+      "lines": 71,
+      "size_bytes": 2061,
+      "imports": 2,
+      "functions": 5,
+      "classes": 5
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/gfpgan_model.py": {
+      "lines": 70,
+      "size_bytes": 2028,
+      "imports": 5,
+      "functions": 7,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/scripts_auto_postprocessing.py": {
+      "lines": 43,
+      "size_bytes": 1449,
+      "imports": 2,
+      "functions": 6,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/npu_specific.py": {
+      "lines": 32,
+      "size_bytes": 649,
+      "imports": 4,
+      "functions": 3,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/ui_loadsave.py": {
+      "lines": 239,
+      "size_bytes": 8966,
+      "imports": 5,
+      "functions": 15,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/deepbooru.py": {
+      "lines": 99,
+      "size_bytes": 3039,
+      "imports": 5,
+      "functions": 6,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/script_callbacks.py": {
+      "lines": 614,
+      "size_bytes": 21499,
+      "imports": 8,
+      "functions": 57,
+      "classes": 9
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/ui_prompt_styles.py": {
+      "lines": 124,
+      "size_bytes": 5842,
+      "imports": 2,
+      "functions": 7,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sub_quadratic_attention.py": {
+      "lines": 216,
+      "size_bytes": 7302,
+      "imports": 6,
+      "functions": 9,
+      "classes": 4
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/xpu_specific.py": {
+      "lines": 139,
+      "size_bytes": 5851,
+      "imports": 4,
+      "functions": 5,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/ui_extra_networks_textual_inversion.py": {
+      "lines": 46,
+      "size_bytes": 1780,
+      "imports": 3,
+      "functions": 5,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/logging_config.py": {
+      "lines": 59,
+      "size_bytes": 1558,
+      "imports": 4,
+      "functions": 3,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/safe.py": {
+      "lines": 197,
+      "size_bytes": 6930,
+      "imports": 13,
+      "functions": 12,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/paths_internal.py": {
+      "lines": 39,
+      "size_bytes": 1641,
+      "imports": 5,
+      "functions": 0,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/shared_cmd_options.py": {
+      "lines": 19,
+      "size_bytes": 856,
+      "imports": 4,
+      "functions": 0,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/txt2img.py": {
+      "lines": 121,
+      "size_bytes": 4725,
+      "imports": 10,
+      "functions": 3,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/paths.py": {
+      "lines": 65,
+      "size_bytes": 2303,
+      "imports": 5,
+      "functions": 1,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/shared_options.py": {
+      "lines": 426,
+      "size_bytes": 49224,
+      "imports": 6,
+      "functions": 0,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_samplers.py": {
+      "lines": 133,
+      "size_bytes": 4396,
+      "imports": 4,
+      "functions": 12,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_hijack.py": {
+      "lines": 410,
+      "size_bytes": 17386,
+      "imports": 20,
+      "functions": 26,
+      "classes": 3
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/ngrok.py": {
+      "lines": 31,
+      "size_bytes": 1146,
+      "imports": 1,
+      "functions": 1,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/xlmr.py": {
+      "lines": 141,
+      "size_bytes": 5996,
+      "imports": 7,
+      "functions": 5,
+      "classes": 4
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/initialize.py": {
+      "lines": 170,
+      "size_bytes": 5718,
+      "imports": 39,
+      "functions": 5,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_samplers_common.py": {
+      "lines": 356,
+      "size_bytes": 13211,
+      "imports": 11,
+      "functions": 25,
+      "classes": 4
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/rng.py": {
+      "lines": 171,
+      "size_bytes": 6346,
+      "imports": 2,
+      "functions": 10,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/util.py": {
+      "lines": 214,
+      "size_bytes": 6479,
+      "imports": 8,
+      "functions": 18,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/ui.py": {
+      "lines": 1236,
+      "size_bytes": 67820,
+      "imports": 36,
+      "functions": 25,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/memmon.py": {
+      "lines": 93,
+      "size_bytes": 2755,
+      "imports": 4,
+      "functions": 7,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/timer.py": {
+      "lines": 92,
+      "size_bytes": 2753,
+      "imports": 2,
+      "functions": 11,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/ui_extra_networks_hypernets.py": {
+      "lines": 49,
+      "size_bytes": 1747,
+      "imports": 4,
+      "functions": 5,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/interrogate.py": {
+      "lines": 223,
+      "size_bytes": 8367,
+      "imports": 13,
+      "functions": 15,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/ui_toprow.py": {
+      "lines": 145,
+      "size_bytes": 7150,
+      "imports": 5,
+      "functions": 9,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/modelloader.py": {
+      "lines": 198,
+      "size_bytes": 7022,
+      "imports": 15,
+      "functions": 6,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_samplers_kdiffusion.py": {
+      "lines": 237,
+      "size_bytes": 10884,
+      "imports": 8,
+      "functions": 5,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/ui_gradio_extensions.py": {
+      "lines": 68,
+      "size_bytes": 2337,
+      "imports": 5,
+      "functions": 6,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/hat_model.py": {
+      "lines": 44,
+      "size_bytes": 1642,
+      "imports": 6,
+      "functions": 3,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/extra_networks.py": {
+      "lines": 226,
+      "size_bytes": 7065,
+      "imports": 7,
+      "functions": 16,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/ui_checkpoint_merger.py": {
+      "lines": 125,
+      "size_bytes": 7765,
+      "imports": 4,
+      "functions": 4,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/infotext_utils.py": {
+      "lines": 547,
+      "size_bytes": 19305,
+      "imports": 12,
+      "functions": 20,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_vae.py": {
+      "lines": 284,
+      "size_bytes": 8502,
+      "imports": 6,
+      "functions": 20,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/cache.py": {
+      "lines": 124,
+      "size_bytes": 4009,
+      "imports": 7,
+      "functions": 5,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/ui_common.py": {
+      "lines": 326,
+      "size_bytes": 13349,
+      "imports": 13,
+      "functions": 10,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_unet.py": {
+      "lines": 95,
+      "size_bytes": 2541,
+      "imports": 2,
+      "functions": 9,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_hijack_checkpoint.py": {
+      "lines": 47,
+      "size_bytes": 1253,
+      "imports": 3,
+      "functions": 5,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/config_states.py": {
+      "lines": 199,
+      "size_bytes": 5875,
+      "imports": 7,
+      "functions": 6,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/masking.py": {
+      "lines": 97,
+      "size_bytes": 3655,
+      "imports": 1,
+      "functions": 4,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_hijack_clip.py": {
+      "lines": 385,
+      "size_bytes": 15341,
+      "imports": 6,
+      "functions": 20,
+      "classes": 5
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_vae_taesd.py": {
+      "lines": 145,
+      "size_bytes": 4859,
+      "imports": 4,
+      "functions": 11,
+      "classes": 4
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/scripts_postprocessing.py": {
+      "lines": 231,
+      "size_bytes": 6996,
+      "imports": 5,
+      "functions": 17,
+      "classes": 4
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_vae_approx.py": {
+      "lines": 104,
+      "size_bytes": 3733,
+      "imports": 4,
+      "functions": 5,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/img2img.py": {
+      "lines": 254,
+      "size_bytes": 11546,
+      "imports": 15,
+      "functions": 2,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_samplers_extra.py": {
+      "lines": 75,
+      "size_bytes": 3100,
+      "imports": 4,
+      "functions": 2,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/codeformer_model.py": {
+      "lines": 65,
+      "size_bytes": 1847,
+      "imports": 4,
+      "functions": 6,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/ui_extra_networks_checkpoints.py": {
+      "lines": 52,
+      "size_bytes": 2003,
+      "imports": 4,
+      "functions": 6,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_models_types.py": {
+      "lines": 41,
+      "size_bytes": 1244,
+      "imports": 3,
+      "functions": 0,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/shared_total_tqdm.py": {
+      "lines": 38,
+      "size_bytes": 956,
+      "imports": 2,
+      "functions": 5,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/esrgan_model.py": {
+      "lines": 63,
+      "size_bytes": 2126,
+      "imports": 4,
+      "functions": 4,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_hijack_open_clip.py": {
+      "lines": 72,
+      "size_bytes": 2549,
+      "imports": 4,
+      "functions": 8,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_samplers_timesteps.py": {
+      "lines": 168,
+      "size_bytes": 6401,
+      "imports": 8,
+      "functions": 12,
+      "classes": 4
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/shared.py": {
+      "lines": 95,
+      "size_bytes": 2848,
+      "imports": 8,
+      "functions": 0,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_samplers_lcm.py": {
+      "lines": 105,
+      "size_bytes": 3904,
+      "imports": 5,
+      "functions": 10,
+      "classes": 3
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/localization.py": {
+      "lines": 38,
+      "size_bytes": 1047,
+      "imports": 3,
+      "functions": 2,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/mac_specific.py": {
+      "lines": 99,
+      "size_bytes": 5902,
+      "imports": 8,
+      "functions": 4,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/ui_extra_networks_checkpoints_user_metadata.py": {
+      "lines": 67,
+      "size_bytes": 2382,
+      "imports": 3,
+      "functions": 5,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/ui_extra_networks_user_metadata.py": {
+      "lines": 206,
+      "size_bytes": 7808,
+      "imports": 6,
+      "functions": 16,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/extensions.py": {
+      "lines": 300,
+      "size_bytes": 11021,
+      "imports": 9,
+      "functions": 16,
+      "classes": 3
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/face_restoration_utils.py": {
+      "lines": 181,
+      "size_bytes": 6443,
+      "imports": 15,
+      "functions": 14,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/upscaler_utils.py": {
+      "lines": 191,
+      "size_bytes": 6103,
+      "imports": 7,
+      "functions": 6,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/restart.py": {
+      "lines": 26,
+      "size_bytes": 638,
+      "imports": 3,
+      "functions": 3,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/patches.py": {
+      "lines": 65,
+      "size_bytes": 1767,
+      "imports": 1,
+      "functions": 3,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/call_queue.py": {
+      "lines": 135,
+      "size_bytes": 4878,
+      "imports": 5,
+      "functions": 8,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/deepbooru_model.py": {
+      "lines": 679,
+      "size_bytes": 35663,
+      "imports": 4,
+      "functions": 3,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/ui_postprocessing.py": {
+      "lines": 65,
+      "size_bytes": 3022,
+      "imports": 4,
+      "functions": 1,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_hijack_xlmr.py": {
+      "lines": 33,
+      "size_bytes": 1417,
+      "imports": 2,
+      "functions": 3,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_schedulers.py": {
+      "lines": 146,
+      "size_bytes": 4951,
+      "imports": 6,
+      "functions": 10,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/infotext_versions.py": {
+      "lines": 47,
+      "size_bytes": 1067,
+      "imports": 3,
+      "functions": 2,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/shared_state.py": {
+      "lines": 169,
+      "size_bytes": 5398,
+      "imports": 7,
+      "functions": 17,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_samplers_compvis.py": {
+      "lines": 1,
+      "size_bytes": 0,
+      "imports": 0,
+      "functions": 0,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/shared_gradio_themes.py": {
+      "lines": 113,
+      "size_bytes": 3968,
+      "imports": 4,
+      "functions": 2,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/upscaler.py": {
+      "lines": 151,
+      "size_bytes": 4208,
+      "imports": 7,
+      "functions": 17,
+      "classes": 5
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/images.py": {
+      "lines": 878,
+      "size_bytes": 34776,
+      "imports": 22,
+      "functions": 36,
+      "classes": 3
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/styles.py": {
+      "lines": 235,
+      "size_bytes": 9338,
+      "imports": 7,
+      "functions": 14,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/shared_items.py": {
+      "lines": 185,
+      "size_bytes": 4869,
+      "imports": 22,
+      "functions": 17,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/import_hook.py": {
+      "lines": 17,
+      "size_bytes": 654,
+      "imports": 3,
+      "functions": 0,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sysinfo.py": {
+      "lines": 216,
+      "size_bytes": 6419,
+      "imports": 15,
+      "functions": 16,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/ui_extensions.py": {
+      "lines": 702,
+      "size_bytes": 29993,
+      "imports": 16,
+      "functions": 19,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/prompt_parser.py": {
+      "lines": 465,
+      "size_bytes": 16279,
+      "imports": 7,
+      "functions": 25,
+      "classes": 6
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/scripts.py": {
+      "lines": 1041,
+      "size_bytes": 40762,
+      "imports": 10,
+      "functions": 77,
+      "classes": 10
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/postprocessing.py": {
+      "lines": 164,
+      "size_bytes": 6477,
+      "imports": 4,
+      "functions": 4,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/cmd_args.py": {
+      "lines": 129,
+      "size_bytes": 18216,
+      "imports": 4,
+      "functions": 0,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/errors.py": {
+      "lines": 151,
+      "size_bytes": 4435,
+      "imports": 8,
+      "functions": 10,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/lowvram.py": {
+      "lines": 166,
+      "size_bytes": 6074,
+      "imports": 3,
+      "functions": 8,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/xlmr_m18.py": {
+      "lines": 167,
+      "size_bytes": 7165,
+      "imports": 7,
+      "functions": 5,
+      "classes": 4
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/progress.py": {
+      "lines": 153,
+      "size_bytes": 5825,
+      "imports": 11,
+      "functions": 9,
+      "classes": 3
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/ui_tempdir.py": {
+      "lines": 101,
+      "size_bytes": 3142,
+      "imports": 7,
+      "functions": 7,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/realesrgan_model.py": {
+      "lines": 106,
+      "size_bytes": 3953,
+      "imports": 5,
+      "functions": 4,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/processing.py": {
+      "lines": 1793,
+      "size_bytes": 79378,
+      "imports": 33,
+      "functions": 67,
+      "classes": 5
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_models_config.py": {
+      "lines": 138,
+      "size_bytes": 5460,
+      "imports": 4,
+      "functions": 4,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/fifo_lock.py": {
+      "lines": 38,
+      "size_bytes": 1020,
+      "imports": 2,
+      "functions": 4,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/initialize_util.py": {
+      "lines": 216,
+      "size_bytes": 8250,
+      "imports": 21,
+      "functions": 15,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/ui_settings.py": {
+      "lines": 346,
+      "size_bytes": 14538,
+      "imports": 8,
+      "functions": 16,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/rng_philox.py": {
+      "lines": 103,
+      "size_bytes": 2985,
+      "imports": 1,
+      "functions": 6,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/gradio_extensons.py": {
+      "lines": 84,
+      "size_bytes": 2660,
+      "imports": 2,
+      "functions": 5,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/launch_utils.py": {
+      "lines": 483,
+      "size_bytes": 19837,
+      "imports": 23,
+      "functions": 21,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/devices.py": {
+      "lines": 296,
+      "size_bytes": 8827,
+      "imports": 9,
+      "functions": 21,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_samplers_cfg_denoiser.py": {
+      "lines": 313,
+      "size_bytes": 14143,
+      "imports": 8,
+      "functions": 13,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/script_loading.py": {
+      "lines": 36,
+      "size_bytes": 1017,
+      "imports": 3,
+      "functions": 2,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/hashes.py": {
+      "lines": 85,
+      "size_bytes": 2113,
+      "imports": 4,
+      "functions": 4,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_hijack_utils.py": {
+      "lines": 37,
+      "size_bytes": 1522,
+      "imports": 1,
+      "functions": 3,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_hijack_ip2p.py": {
+      "lines": 11,
+      "size_bytes": 360,
+      "imports": 2,
+      "functions": 1,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/dat_model.py": {
+      "lines": 80,
+      "size_bytes": 2684,
+      "imports": 5,
+      "functions": 4,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/torch_utils.py": {
+      "lines": 26,
+      "size_bytes": 684,
+      "imports": 3,
+      "functions": 2,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_disable_initialization.py": {
+      "lines": 233,
+      "size_bytes": 11193,
+      "imports": 5,
+      "functions": 24,
+      "classes": 4
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/profiling.py": {
+      "lines": 47,
+      "size_bytes": 1301,
+      "imports": 2,
+      "functions": 4,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/gitpython_hack.py": {
+      "lines": 43,
+      "size_bytes": 1464,
+      "imports": 4,
+      "functions": 3,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_hijack_unet.py": {
+      "lines": 155,
+      "size_bytes": 7113,
+      "imports": 6,
+      "functions": 9,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/extra_networks_hypernet.py": {
+      "lines": 29,
+      "size_bytes": 1120,
+      "imports": 2,
+      "functions": 3,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/sd_samplers_timesteps_impl.py": {
+      "lines": 179,
+      "size_bytes": 7305,
+      "imports": 7,
+      "functions": 9,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/ui_components.py": {
+      "lines": 146,
+      "size_bytes": 3929,
+      "imports": 1,
+      "functions": 19,
+      "classes": 11
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/processing_scripts/refiner.py": {
+      "lines": 51,
+      "size_bytes": 2270,
+      "imports": 5,
+      "functions": 6,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/processing_scripts/seed.py": {
+      "lines": 106,
+      "size_bytes": 5410,
+      "imports": 7,
+      "functions": 7,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/processing_scripts/sampler.py": {
+      "lines": 46,
+      "size_bytes": 2207,
+      "imports": 4,
+      "functions": 4,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/processing_scripts/comments.py": {
+      "lines": 50,
+      "size_bytes": 1694,
+      "imports": 2,
+      "functions": 5,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/hypernetworks/ui.py": {
+      "lines": 39,
+      "size_bytes": 1482,
+      "imports": 4,
+      "functions": 2,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/hypernetworks/hypernetwork.py": {
+      "lines": 784,
+      "size_bytes": 35141,
+      "imports": 19,
+      "functions": 25,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/textual_inversion/ui.py": {
+      "lines": 39,
+      "size_bytes": 1231,
+      "imports": 4,
+      "functions": 2,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/textual_inversion/image_embedding.py": {
+      "lines": 225,
+      "size_bytes": 8359,
+      "imports": 11,
+      "functions": 12,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/textual_inversion/textual_inversion.py": {
+      "lines": 710,
+      "size_bytes": 30963,
+      "imports": 18,
+      "functions": 29,
+      "classes": 3
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/textual_inversion/dataset.py": {
+      "lines": 246,
+      "size_bytes": 9939,
+      "imports": 13,
+      "functions": 15,
+      "classes": 6
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/textual_inversion/autocrop.py": {
+      "lines": 346,
+      "size_bytes": 11796,
+      "imports": 7,
+      "functions": 15,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/textual_inversion/learn_schedule.py": {
+      "lines": 82,
+      "size_bytes": 2716,
+      "imports": 1,
+      "functions": 6,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/textual_inversion/saving_settings.py": {
+      "lines": 65,
+      "size_bytes": 1576,
+      "imports": 3,
+      "functions": 1,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/api/models.py": {
+      "lines": 330,
+      "size_bytes": 16555,
+      "imports": 7,
+      "functions": 4,
+      "classes": 36
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/api/api.py": {
+      "lines": 929,
+      "size_bytes": 42038,
+      "imports": 44,
+      "functions": 59,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/models/diffusion/ddpm_edit.py": {
+      "lines": 1461,
+      "size_bytes": 67976,
+      "imports": 18,
+      "functions": 61,
+      "classes": 5
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/models/sd3/sd3_cond.py": {
+      "lines": 223,
+      "size_bytes": 7897,
+      "imports": 7,
+      "functions": 21,
+      "classes": 4
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/models/sd3/mmdit.py": {
+      "lines": 623,
+      "size_bytes": 24480,
+      "imports": 7,
+      "functions": 36,
+      "classes": 11
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/models/sd3/other_impls.py": {
+      "lines": 511,
+      "size_bytes": 24104,
+      "imports": 5,
+      "functions": 50,
+      "classes": 24
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/models/sd3/sd3_impls.py": {
+      "lines": 375,
+      "size_bytes": 16415,
+      "imports": 5,
+      "functions": 36,
+      "classes": 11
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/models/sd3/sd3_model.py": {
+      "lines": 97,
+      "size_bytes": 3807,
+      "imports": 6,
+      "functions": 16,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/models/diffusion/uni_pc/__init__.py": {
+      "lines": 2,
+      "size_bytes": 48,
+      "imports": 1,
+      "functions": 0,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/models/diffusion/uni_pc/uni_pc.py": {
+      "lines": 864,
+      "size_bytes": 37903,
+      "imports": 3,
+      "functions": 27,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/modules/models/diffusion/uni_pc/sampler.py": {
+      "lines": 102,
+      "size_bytes": 3897,
+      "imports": 3,
+      "functions": 4,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/scripts/postprocessing_upscale.py": {
+      "lines": 196,
+      "size_bytes": 10189,
+      "imports": 7,
+      "functions": 10,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/scripts/prompt_matrix.py": {
+      "lines": 109,
+      "size_bytes": 4669,
+      "imports": 7,
+      "functions": 4,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/scripts/custom_code.py": {
+      "lines": 91,
+      "size_bytes": 2412,
+      "imports": 7,
+      "functions": 7,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/scripts/loopback.py": {
+      "lines": 141,
+      "size_bytes": 5200,
+      "imports": 6,
+      "functions": 5,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/scripts/postprocessing_gfpgan.py": {
+      "lines": 33,
+      "size_bytes": 1111,
+      "imports": 4,
+      "functions": 2,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/scripts/poor_mans_outpainting.py": {
+      "lines": 147,
+      "size_bytes": 5567,
+      "imports": 7,
+      "functions": 4,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/scripts/postprocessing_codeformer.py": {
+      "lines": 37,
+      "size_bytes": 1549,
+      "imports": 4,
+      "functions": 2,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/scripts/img2imgalt.py": {
+      "lines": 219,
+      "size_bytes": 8952,
+      "imports": 8,
+      "functions": 8,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/scripts/xyz_grid.py": {
+      "lines": 818,
+      "size_bytes": 38165,
+      "imports": 20,
+      "functions": 48,
+      "classes": 5
+    },
+    "/Users/blackmamba/stable-diffusion-webui/scripts/outpainting_mk_2.py": {
+      "lines": 296,
+      "size_bytes": 13295,
+      "imports": 9,
+      "functions": 10,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/scripts/sd_upscale.py": {
+      "lines": 102,
+      "size_bytes": 3856,
+      "imports": 7,
+      "functions": 4,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/scripts/prompts_from_file.py": {
+      "lines": 192,
+      "size_bytes": 6412,
+      "imports": 8,
+      "functions": 10,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/SwinIR/preload.py": {
+      "lines": 7,
+      "size_bytes": 221,
+      "imports": 2,
+      "functions": 1,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/ScuNET/preload.py": {
+      "lines": 7,
+      "size_bytes": 221,
+      "imports": 2,
+      "functions": 1,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/Lora/network_oft.py": {
+      "lines": 119,
+      "size_bytes": 5247,
+      "imports": 3,
+      "functions": 3,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/Lora/ui_edit_user_metadata.py": {
+      "lines": 227,
+      "size_bytes": 8477,
+      "imports": 6,
+      "functions": 11,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/Lora/lora_logger.py": {
+      "lines": 34,
+      "size_bytes": 929,
+      "imports": 3,
+      "functions": 1,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/Lora/ui_extra_networks_lora.py": {
+      "lines": 91,
+      "size_bytes": 3706,
+      "imports": 6,
+      "functions": 6,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/Lora/network_hada.py": {
+      "lines": 56,
+      "size_bytes": 1930,
+      "imports": 2,
+      "functions": 3,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/Lora/lyco_helpers.py": {
+      "lines": 69,
+      "size_bytes": 2335,
+      "imports": 1,
+      "functions": 4,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/Lora/network_glora.py": {
+      "lines": 34,
+      "size_bytes": 1246,
+      "imports": 1,
+      "functions": 3,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/Lora/preload.py": {
+      "lines": 9,
+      "size_bytes": 505,
+      "imports": 3,
+      "functions": 1,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/Lora/network_lokr.py": {
+      "lines": 65,
+      "size_bytes": 2290,
+      "imports": 3,
+      "functions": 4,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/Lora/network_norm.py": {
+      "lines": 29,
+      "size_bytes": 889,
+      "imports": 1,
+      "functions": 3,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/Lora/extra_networks_lora.py": {
+      "lines": 63,
+      "size_bytes": 2585,
+      "imports": 2,
+      "functions": 3,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/Lora/network_full.py": {
+      "lines": 28,
+      "size_bytes": 877,
+      "imports": 1,
+      "functions": 3,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/Lora/networks.py": {
+      "lines": 738,
+      "size_bytes": 28468,
+      "imports": 21,
+      "functions": 29,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/Lora/network.py": {
+      "lines": 229,
+      "size_bytes": 7716,
+      "imports": 10,
+      "functions": 15,
+      "classes": 5
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/Lora/network_lora.py": {
+      "lines": 95,
+      "size_bytes": 4022,
+      "imports": 5,
+      "functions": 5,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/Lora/lora.py": {
+      "lines": 10,
+      "size_bytes": 348,
+      "imports": 1,
+      "functions": 0,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/Lora/lora_patches.py": {
+      "lines": 32,
+      "size_bytes": 2525,
+      "imports": 3,
+      "functions": 2,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/Lora/network_ia3.py": {
+      "lines": 31,
+      "size_bytes": 878,
+      "imports": 1,
+      "functions": 3,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/LDSR/sd_hijack_ddpm_v1.py": {
+      "lines": 1444,
+      "size_bytes": 67254,
+      "imports": 18,
+      "functions": 61,
+      "classes": 4
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/LDSR/preload.py": {
+      "lines": 7,
+      "size_bytes": 215,
+      "imports": 2,
+      "functions": 1,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/LDSR/vqvae_quantize.py": {
+      "lines": 148,
+      "size_bytes": 6478,
+      "imports": 4,
+      "functions": 5,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/LDSR/ldsr_model_arch.py": {
+      "lines": 251,
+      "size_bytes": 9759,
+      "imports": 13,
+      "functions": 7,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/LDSR/sd_hijack_autoencoder.py": {
+      "lines": 294,
+      "size_bytes": 11836,
+      "imports": 12,
+      "functions": 20,
+      "classes": 2
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/hypertile/hypertile.py": {
+      "lines": 352,
+      "size_bytes": 14160,
+      "imports": 8,
+      "functions": 9,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/hypertile/scripts/hypertile_script.py": {
+      "lines": 123,
+      "size_bytes": 7329,
+      "imports": 3,
+      "functions": 9,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/LDSR/scripts/ldsr_model.py": {
+      "lines": 69,
+      "size_bytes": 3128,
+      "imports": 8,
+      "functions": 4,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/soft-inpainting/scripts/soft_inpainting.py": {
+      "lines": 761,
+      "size_bytes": 30877,
+      "imports": 20,
+      "functions": 26,
+      "classes": 3
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/Lora/scripts/lora_script.py": {
+      "lines": 103,
+      "size_bytes": 4080,
+      "imports": 10,
+      "functions": 6,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/ScuNET/scripts/scunet_model.py": {
+      "lines": 75,
+      "size_bytes": 3095,
+      "imports": 5,
+      "functions": 4,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/extra-options-section/scripts/extra_options_section.py": {
+      "lines": 83,
+      "size_bytes": 3983,
+      "imports": 4,
+      "functions": 6,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/postprocessing-for-training/scripts/postprocessing_create_flipped_copies.py": {
+      "lines": 33,
+      "size_bytes": 1118,
+      "imports": 3,
+      "functions": 2,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/postprocessing-for-training/scripts/postprocessing_focal_crop.py": {
+      "lines": 55,
+      "size_bytes": 2338,
+      "imports": 3,
+      "functions": 2,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/postprocessing-for-training/scripts/postprocessing_autosized_crop.py": {
+      "lines": 65,
+      "size_bytes": 3081,
+      "imports": 3,
+      "functions": 4,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/postprocessing-for-training/scripts/postprocessing_split_oversized.py": {
+      "lines": 72,
+      "size_bytes": 2410,
+      "imports": 5,
+      "functions": 3,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/postprocessing-for-training/scripts/postprocessing_caption.py": {
+      "lines": 31,
+      "size_bytes": 941,
+      "imports": 2,
+      "functions": 2,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/canvas-zoom-and-pan/scripts/hotkey_config.py": {
+      "lines": 18,
+      "size_bytes": 1961,
+      "imports": 2,
+      "functions": 0,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/extensions-builtin/SwinIR/scripts/swinir_model.py": {
+      "lines": 96,
+      "size_bytes": 3767,
+      "imports": 7,
+      "functions": 5,
+      "classes": 1
+    },
+    "/Users/blackmamba/stable-diffusion-webui/launch.py": {
+      "lines": 49,
+      "size_bytes": 1249,
+      "imports": 1,
+      "functions": 1,
+      "classes": 0
+    },
+    "/Users/blackmamba/stable-diffusion-webui/webui.py": {
+      "lines": 163,
+      "size_bytes": 5251,
+      "imports": 14,
+      "functions": 3,
+      "classes": 0
+    }
+  },
+  "top_issues": [
+    {
+      "file_path": "/Users/blackmamba/stable-diffusion-webui/modules/extras.py",
+      "line_number": 88,
+      "issue_type": "complexity",
+      "severity": "high",
+      "description": "Funci\u00f3n 'run_modelmerger' con alta complejidad ciclom\u00e1tica (36)",
+      "suggestion": "Refactorizar para reducir complejidad",
+      "estimated_impact": 0.7
+    },
+    {
+      "file_path": "/Users/blackmamba/stable-diffusion-webui/modules/ui_extra_networks.py",
+      "line_number": 511,
+      "issue_type": "complexity",
+      "severity": "high",
+      "description": "Funci\u00f3n 'create_dirs_view_html' con alta complejidad ciclom\u00e1tica (11)",
+      "suggestion": "Refactorizar para reducir complejidad",
+      "estimated_impact": 0.7
+    },
+    {
+      "file_path": "/Users/blackmamba/stable-diffusion-webui/modules/sd_models.py",
+      "line_number": 410,
+      "issue_type": "complexity",
+      "severity": "high",
+      "description": "Funci\u00f3n 'load_model_weights' con alta complejidad ciclom\u00e1tica (24)",
+      "suggestion": "Refactorizar para reducir complejidad",
+      "estimated_impact": 0.7
+    },
+    {
+      "file_path": "/Users/blackmamba/stable-diffusion-webui/modules/sd_models.py",
+      "line_number": 940,
+      "issue_type": "complexity",
+      "severity": "high",
+      "description": "Funci\u00f3n 'reload_model_weights' con alta complejidad ciclom\u00e1tica (11)",
+      "suggestion": "Refactorizar para reducir complejidad",
+      "estimated_impact": 0.7
+    },
+    {
+      "file_path": "/Users/blackmamba/stable-diffusion-webui/modules/ui_loadsave.py",
+      "line_number": 36,
+      "issue_type": "complexity",
+      "severity": "high",
+      "description": "Funci\u00f3n 'add_component' con alta complejidad ciclom\u00e1tica (25)",
+      "suggestion": "Refactorizar para reducir complejidad",
+      "estimated_impact": 0.7
+    },
+    {
+      "file_path": "/Users/blackmamba/stable-diffusion-webui/modules/ui_loadsave.py",
+      "line_number": 41,
+      "issue_type": "complexity",
+      "severity": "high",
+      "description": "Funci\u00f3n 'apply_field' con alta complejidad ciclom\u00e1tica (11)",
+      "suggestion": "Refactorizar para reducir complejidad",
+      "estimated_impact": 0.7
+    },
+    {
+      "file_path": "/Users/blackmamba/stable-diffusion-webui/modules/script_callbacks.py",
+      "line_number": 150,
+      "issue_type": "complexity",
+      "severity": "high",
+      "description": "Funci\u00f3n 'sort_callbacks' con alta complejidad ciclom\u00e1tica (16)",
+      "suggestion": "Refactorizar para reducir complejidad",
+      "estimated_impact": 0.7
+    },
+    {
+      "file_path": "/Users/blackmamba/stable-diffusion-webui/modules/safe.py",
+      "line_number": 34,
+      "issue_type": "complexity",
+      "severity": "high",
+      "description": "Funci\u00f3n 'find_class' con alta complejidad ciclom\u00e1tica (13)",
+      "suggestion": "Refactorizar para reducir complejidad",
+      "estimated_impact": 0.7
+    },
+    {
+      "file_path": "/Users/blackmamba/stable-diffusion-webui/modules/sd_hijack.py",
+      "line_number": 205,
+      "issue_type": "complexity",
+      "severity": "high",
+      "description": "Funci\u00f3n 'hijack' con alta complejidad ciclom\u00e1tica (15)",
+      "suggestion": "Refactorizar para reducir complejidad",
+      "estimated_impact": 0.7
+    },
+    {
+      "file_path": "/Users/blackmamba/stable-diffusion-webui/modules/ui.py",
+      "line_number": 253,
+      "issue_type": "complexity",
+      "severity": "high",
+      "description": "Funci\u00f3n 'create_ui' con alta complejidad ciclom\u00e1tica (46)",
+      "suggestion": "Refactorizar para reducir complejidad",
+      "estimated_impact": 0.7
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": "high",
+      "category": "performance",
+      "title": "Implementar Lazy Loading de Imports",
+      "description": "Se detectaron 666 imports bloqueantes que ralentizan el startup",
+      "estimated_benefit": "Reducci\u00f3n del 20-40% en tiempo de inicio",
+      "effort": "medium"
+    },
+    {
+      "priority": "medium",
+      "category": "maintainability",
+      "title": "Refactorizaci\u00f3n de Funciones Grandes",
+      "description": "Se encontraron 115 funciones excesivamente largas",
+      "estimated_benefit": "Mejor mantenibilidad y testing",
+      "effort": "medium"
+    },
+    {
+      "priority": "medium",
+      "category": "technical_debt",
+      "title": "Resoluci\u00f3n de Deuda T\u00e9cnica",
+      "description": "48 TODOs/FIXMEs pendientes",
+      "estimated_benefit": "C\u00f3digo m\u00e1s robusto y confiable",
+      "effort": "high"
+    },
+    {
+      "priority": "high",
+      "category": "architecture",
+      "title": "Mejora Arquitectural General",
+      "description": "Score de mantenibilidad bajo: 0.0/100",
+      "estimated_benefit": "Mejor escalabilidad y mantenibilidad general",
+      "effort": "high"
+    }
+  ]
+}

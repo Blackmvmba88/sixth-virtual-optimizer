@@ -1,0 +1,68 @@
+{
+  "timestamp": 1762143793.8770869,
+  "patterns_learned": 1,
+  "solutions_generated": 1,
+  "error_patterns": {
+    "ab5a2817": {
+      "pattern_id": "ab5a2817",
+      "error_type": "complexity",
+      "frequency": 10,
+      "common_causes": [
+        "Problema distribuido en m\u00faltiples archivos",
+        "T\u00e9rminos comunes: alta, complejidad, ciclom\u00e1tica",
+        "Problema cr\u00edtico que requiere atenci\u00f3n inmediata"
+      ],
+      "auto_solution": "\n# Soluci\u00f3n: Strategy Pattern + Early Returns\nfrom abc import ABC, abstractmethod\nfrom typing import Dict, Callable\n\nclass ProcessingStrategy(ABC):\n    @abstractmethod\n    def process(self, data): pass\n\nclass StrategyProcessor:\n    def __init__(self):\n        self.strategies: Dict[str, ProcessingStrategy] = {}\n    \n    def register_strategy(self, key: str, strategy: ProcessingStrategy):\n        self.strategies[key] = strategy\n    \n    def process(self, data_type: str, data):\n        # Early return para casos simples\n        if not data:\n            return None\n        \n        strategy = self.strategies.get(data_type)\n        if not strategy:\n            raise ValueError(f\"No strategy for {data_type}\")\n        \n        return strategy.process(data)\n",
+      "confidence": 0.95,
+      "example_traceback": "{'file': '/Users/blackmamba/stable-diffusion-webui/modules/extras.py', 'line': 88, 'description': \"Funci\u00f3n 'run_modelmerger' con alta complejidad ciclom\u00e1tica (36)\", 'severity': 'high'}"
+    }
+  },
+  "auto_solutions": [
+    {
+      "solution_id": "auto_fix_ab5a2817",
+      "target_file": "auto_detected",
+      "problem_description": "complexity pattern detected 10 times",
+      "solution_code": "\n# Soluci\u00f3n: Strategy Pattern + Early Returns\nfrom abc import ABC, abstractmethod\nfrom typing import Dict, Callable\n\nclass ProcessingStrategy(ABC):\n    @abstractmethod\n    def process(self, data): pass\n\nclass StrategyProcessor:\n    def __init__(self):\n        self.strategies: Dict[str, ProcessingStrategy] = {}\n    \n    def register_strategy(self, key: str, strategy: ProcessingStrategy):\n        self.strategies[key] = strategy\n    \n    def process(self, data_type: str, data):\n        # Early return para casos simples\n        if not data:\n            return None\n        \n        strategy = self.strategies.get(data_type)\n        if not strategy:\n            raise ValueError(f\"No strategy for {data_type}\")\n        \n        return strategy.process(data)\n",
+      "test_code": "\n# Test autom\u00e1tico para complexity\nimport unittest\n\nclass TestComplexityFix(unittest.TestCase):\n    def test_solution_applied(self):\n        # Verificar que la soluci\u00f3n se aplica correctamente\n        pass\n    \n    def test_no_regression(self):\n        # Verificar que no hay regresiones\n        pass\n    \n    def test_performance_impact(self):\n        # Verificar impacto en rendimiento\n        pass\n\nif __name__ == '__main__':\n    unittest.main()\n",
+      "success_rate": 0.76,
+      "side_effects": []
+    }
+  ],
+  "prevention_system": {
+    "total_rules": 1,
+    "rules": [
+      {
+        "pattern_type": "complexity",
+        "detection_regex": "if.*if.*if.*:",
+        "prevention_action": "Sugerir refactoring",
+        "severity": "high"
+      }
+    ],
+    "monitor_files": [
+      "modules/initialize.py",
+      "modules/shared.py",
+      "webui.py",
+      "launch.py"
+    ],
+    "auto_fix_enabled": true,
+    "notification_threshold": "medium"
+  },
+  "recommendations": [
+    {
+      "priority": "high",
+      "category": "prevention",
+      "title": "Implementar prevenci\u00f3n para complexity",
+      "description": "Patr\u00f3n detectado 10 veces con 95.0% confianza",
+      "action": "Aplicar soluci\u00f3n autom\u00e1tica: \n# Soluci\u00f3n: Strategy Pattern + Early Returns\nfrom abc import ABC, abstractmethod\nfrom typing import...",
+      "effort": "low"
+    },
+    {
+      "priority": "medium",
+      "category": "monitoring",
+      "title": "Activar monitoreo autom\u00e1tico de errores",
+      "description": "Sistema puede prevenir 1 tipos de errores",
+      "action": "Implementar hooks de pre-commit y CI/CD",
+      "effort": "medium"
+    }
+  ]
+}
